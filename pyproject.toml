@@ -1,0 +1,21 @@
+[project]
+name = "sar3d"
+version = "0.1.0"
+description = "Library for reconstruction of 3D synthetic aperture radar (SAR) images from measurement or simulation data."
+readme = "README.md"
+authors = [
+    { name = "Matthew Dvorsky", email = "matthew.ryan.dvorsky@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "jax>=0.6.2",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.25,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.10.9",
+]
